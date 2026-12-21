@@ -228,7 +228,7 @@ function tryFixMechanism() {
   State.inventory = State.inventory.filter(i => i !== 'part1' && i !== 'part2');
   State.selectedItem = null;
 
-  showCutscene('Механизм ожил! Рычаг в коридоре теперь работает.', () => {
+  showCutscene('Механизм был починен! Рычаг в коридоре теперь работает исправно.', () => {
     goTo('corridor');
   });
 }
